@@ -2,6 +2,8 @@
 
 Hub esplorativo in stile Steam/Epic Games dedicato esclusivamente ai **giochi free-to-play**. Catalogo dinamico con dati live dall'API [FreeToGame](https://www.freetogame.com/api-doc), interfaccia dark "premium industriale" con accenti HUD verde acido, layout masonry asimmetrico responsive, e tutto il flusso navigazionale tipico di una vetrina di gaming moderna.
 
+**Preview live → [loot-and-play.vercel.app/catalog](https://loot-and-play.vercel.app/catalog)**
+
 ![Home — Catalogo](docs/screenshots/01-catalog-desktop.png)
 
 ## Caratteristiche
